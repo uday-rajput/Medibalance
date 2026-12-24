@@ -28,8 +28,8 @@ export default function ReportsPage() {
         <div className="flex flex-wrap gap-2">
           {[
             { format: 'csv', label: 'CSV', icon: FileSpreadsheet },
-            { format: 'html', label: 'HTML', icon: FileText },
-            { format: 'json', label: 'JSON', icon: FileCode2 },
+            // { format: 'html', label: 'HTML', icon: FileText },
+            // { format: 'json', label: 'JSON', icon: FileCode2 },
           ].map(({ format, label, icon: Icon }) => (
             <button key={format} type="button" onClick={() => download(`/reports/summary?format=${format}`, `medibalance-summary.${format}`)} className="btn-secondary">
               <Icon className="h-4 w-4" /> <Download className="h-3.5 w-3.5" /> {label} Summary
@@ -48,7 +48,8 @@ export default function ReportsPage() {
               { key: 'createdAt', header: 'Created', render: (r) => new Date(r.createdAt).toLocaleString() },
               { key: 'exports', header: 'Export', render: (r) => (
                 <div className="flex gap-1.5">
-                  {['csv', 'html', 'json'].map((format) => (
+                  {/* {['csv', 'html', 'json'].map((format) => ( */}
+                  {['csv'].map((format) => (
                     <button
                       key={format}
                       type="button"

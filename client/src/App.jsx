@@ -42,7 +42,7 @@ export default function App() {
               <Route path="comparison" element={<Navigate to="/simulator?tab=comparison" replace />} />
               <Route path="history" element={<Navigate to="/simulator?tab=history" replace />} />
               <Route path="analytics" element={<AnalyticsPage />} />
-              <Route path="ai" element={<AiAdvisorPage />} />
+              {/* <Route path="ai" element={<AiAdvisorPage />} /> */}
               <Route path="reports" element={<ReportsPage />} />
               <Route path="notifications" element={<NotificationsPage />} />
               <Route path="settings" element={<SettingsPage />} />

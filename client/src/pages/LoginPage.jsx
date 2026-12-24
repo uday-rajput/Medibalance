@@ -49,13 +49,14 @@ export default function LoginPage() {
           <span className="mx-auto mb-3 inline-flex rounded-xl bg-white/10 p-3">
             <HeartPulse className="h-8 w-8 text-teal-300" />
           </span>
-          <h1 className="text-3xl font-bold tracking-tight">MediBalance</h1>
-          <p className="mt-1 text-sm text-teal-100">Hospital Resource Allocation &amp; Surge Simulation</p>
+          <h1 className="text-3xl font-bold tracking-tight ">MediBalance</h1>
+          <p className="mt-1 text-sm text-teal-100">Hospital Resource Allocation</p>
+          {/* <p className="mt-1 text-sm text-teal-100">Hospital Resource Allocation &amp; Surge Simulation</p> */}
         </div>
 
         <div className="card">
-          <h2 className="mb-1 text-lg font-semibold text-navy-800">Sign in to the simulation console</h2>
-          <p className="mb-5 text-xs text-slate-500">Role-based access · Advisory simulation only</p>
+          <h2 className="mb-1 text-lg font-semibold text-navy-800">Sign in</h2>
+          {/* <p className="mb-5 text-xs text-slate-500">Role-based access · Advisory simulation only</p> */}
 
           <form onSubmit={handleSubmit(onSubmit)} className="space-y-4" noValidate>
             <Field label="Email" error={errors.email?.message}>
@@ -111,7 +112,7 @@ export default function LoginPage() {
           </div>
         </div>
 
-        <AdvisoryBanner text="All patients are synthetic and all priorities are fictional categories. Simulation and AI outputs are advisory and are not medically validated triage." />
+        {/* <AdvisoryBanner text="All patients are synthetic and all priorities are fictional categories. Simulation and AI outputs are advisory and are not medically validated triage." /> */}
       </div>
     </div>
   );

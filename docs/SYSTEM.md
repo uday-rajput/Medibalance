@@ -22,8 +22,7 @@ The application is a MERN stack (MongoDB, Express, React, Node.js) application w
 
 > **Project Name:** MediBalance  
 > **Problem Statement ID:** PS-19  
-> **Category:** Healthcare & Assistive Technology  
-> **Difficulty:** Medium  
+> **Category:** Healthcare & Assistive Technology
 > **Domain:** Software  
 >
 > **PROBLEM:** Hospital beds, staff and equipment may be limited during demand surges.
