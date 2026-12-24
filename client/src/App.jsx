@@ -38,7 +38,7 @@ export default function App() {
               <Route path="resources" element={<ResourcesPage />} />
               <Route path="priority" element={<Navigate to="/settings?tab=priority" replace />} />
               <Route path="allocations" element={<AllocationCenterPage />} />
-              <Route path="simulator" element={<SimulatorPage />} />
+              {/* <Route path="simulator" element={<SimulatorPage />} /> */}
               <Route path="comparison" element={<Navigate to="/simulator?tab=comparison" replace />} />
               <Route path="history" element={<Navigate to="/simulator?tab=history" replace />} />
               <Route path="analytics" element={<AnalyticsPage />} />

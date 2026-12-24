@@ -49,7 +49,13 @@ export default function LoginPage() {
           <span className="mx-auto mb-3 inline-flex rounded-xl bg-white/10 p-3">
             <HeartPulse className="h-8 w-8 text-teal-300" />
           </span>
-          <h1 className="text-3xl font-bold tracking-tight ">MediBalance</h1>
+          {/* <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight drop-shadow-lg mb-3">MediBalance</h1> */}
+            <h1 className="text-4xl sm:text-5xl font-black tracking-tight
+                 bg-gradient-to-r from-white via-cyan-100 to-teal-300
+                 bg-clip-text text-transparent
+                 drop-shadow-[0_0_18px_rgba(45,212,191,0.25)]">
+    MediBalance
+  </h1>
           <p className="mt-1 text-sm text-teal-100">Hospital Resource Allocation</p>
           {/* <p className="mt-1 text-sm text-teal-100">Hospital Resource Allocation &amp; Surge Simulation</p> */}
         </div>
